@@ -49,7 +49,7 @@
     }
 
     body {
-      background-color: #F7F0DC;
+      background-color: beige;
       color: var(--text-dark);
       padding-bottom: 60px;
       position: relative;
@@ -1636,7 +1636,7 @@
       let sorted = [...currentProducts];
       if (sortValue === 'low-high') sorted.sort((a, b) => a.price - b.price);
       else if (sortValue === 'high-low') sorted.sort((a, b) => b.price - a.price);
-      else sorted.sort((a, b) => b.id - a.id);
+      else sorted.sort((a, b) => a.id - b.id);
       renderProducts(sorted);
     }
 
